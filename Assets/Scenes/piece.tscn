@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://ddi0va10q1xgv"]
+
+[ext_resource type="Script" uid="uid://j3vvm8qyanp8" path="res://Assets/Scripts/piece.gd" id="1_b4wjv"]
+[ext_resource type="Texture2D" uid="uid://7s8xrjvl5gb0" path="res://Assets/Sprites/pieces.png" id="1_pa3tw"]
+
+[node name="Piece" type="Node2D" unique_id=1133211362]
+script = ExtResource("1_b4wjv")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1873847586]
+scale = Vector2(2, 2)
+texture = ExtResource("1_pa3tw")
+region_enabled = true
+region_rect = Rect2(0, 0, 32, 32)

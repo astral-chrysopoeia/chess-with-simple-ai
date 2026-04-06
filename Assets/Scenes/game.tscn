@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://bwubl6luyv152"]
+
+[ext_resource type="Script" uid="uid://dbtdewn1awa1e" path="res://Assets/Scripts/game.gd" id="1_pfbgl"]
+[ext_resource type="Script" uid="uid://bac0cgcecyn4m" path="res://Assets/Scripts/board.gd" id="2_lcp10"]
+
+[node name="Game" type="Node2D" unique_id=1503110913]
+script = ExtResource("1_pfbgl")
+
+[node name="Board" type="Node2D" parent="." unique_id=1388526816]
+script = ExtResource("2_lcp10")
+
+[node name="Control" type="Control" parent="." unique_id=1512260453]
+z_index = 10
+layout_mode = 3
+anchors_preset = 0
+offset_right = 512.0
+offset_bottom = 512.0
+
+[node name="ColorRect" type="ColorRect" parent="Control" unique_id=1619266315]
+layout_mode = 0
+offset_right = 512.0
+offset_bottom = 512.0
+color = Color(0.22670749, 0.22670752, 0.22670743, 0.7294118)
+
+[node name="Win Label" type="Label" parent="Control" unique_id=1343254436]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -185.5
+offset_top = -33.5
+offset_right = 185.5
+offset_bottom = 33.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+text = "Player One Won"
+
+[node name="Button" type="Button" parent="Control" unique_id=497362324]
+layout_mode = 0
+offset_left = 191.0
+offset_top = 302.0
+offset_right = 318.0
+offset_bottom = 344.0
+theme_override_font_sizes/font_size = 24
+text = "Play Again"
+
+[connection signal="pressed" from="Control/Button" to="." method="_on_button_pressed"]
